@@ -9,9 +9,9 @@
  */
 
 export default {
-	// async fetch(request, env, ctx) {
-	// 	return new Response("Hello World!");
-	// },
+	async fetch(request, env, ctx) {
+		return new Response("Hello World!");
+	},
 	async fetch(request, env) {
 		// Get the object key from the URL path
 		// For example: /images/cat.png -> images/cat.png
